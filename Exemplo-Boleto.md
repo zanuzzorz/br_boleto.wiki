@@ -1,4 +1,5 @@
-# Boletos Bancários
+## Como usar
+Gerando boletos bancários com a gem
 
 **Vejamos um exemplo com o banco Unicred**
 
