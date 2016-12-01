@@ -15,7 +15,7 @@ gem 'br_boleto'
 ## Como usar
 * [Introdução](https://github.com/zanuzzorz/br_boleto/wiki/Introdução)
 
-## Exemplos de uso
+## Exemplos
 
 * [Boleto](https://github.com/zanuzzorz/br_boleto/wiki/Exemplo-Boleto)
 
