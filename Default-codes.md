@@ -24,7 +24,7 @@ def default_codigo_multa
 	'3'
 end
 ```
-Caso o banco não utilize algum dos padrões da gem, então ele deve sobreescrever o método do código desejado na Classe da Conta do banco.
+Caso o banco não utilize algum dos padrões da gem, então ele deve sobreescrever o método do código desejado na conta (class BrBoleto::Conta) do banco.
 
 **Exemplos de códigos que precisam ser alterados pelo bancos**
 
