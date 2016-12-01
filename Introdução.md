@@ -1,7 +1,5 @@
 ## Começando
 
-Introdução de como utilizar a gem.
-
 Em todas as classes desenvolvidas é possível instanciar objetos em forma de `Hash` ou `Block`. Exemplo:
 ```ruby
 obj1 = BrBoleto::Pagador.new(nome: 'João')
