@@ -139,9 +139,9 @@ Você pode usar as próprias classes da gem, porém, **recomendo criar uma subcl
 
 ## Exemplos de uso
 
-* [Boleto](https://github.com/zanuzzorz/br_boleto/wiki/Boleto)
+* [Boleto](https://github.com/zanuzzorz/br_boleto/wiki/Exemplo-Boleto)
 
-* [Arquivo de Remessa](https://github.com/zanuzzorz/br_boleto/wiki/Arquivo-de-Remessa)
+* [Arquivo de Remessa](https://github.com/zanuzzorz/br_boleto/wiki/Exemplo-Remessa)
 
 ## Documentação
 
