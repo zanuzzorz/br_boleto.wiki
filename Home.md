@@ -14,9 +14,9 @@ gem 'br_boleto'
 ```
 ## Exemplos
 
-* [Boleto](https://github.com/Brunomm/br_boleto/wiki/Boleto)
+* [Boleto](https://github.com/zanuzzorz/br_boleto/wiki/Boleto)
 
-* [Arquivo de Remessa](https://github.com/Brunomm/br_boleto/wiki/Arquivo-de-Remessa)
+* [Arquivo de Remessa](https://github.com/zanuzzorz/br_boleto/wiki/Arquivo-de-Remessa)
 
 ## Documentação
 
