@@ -1,0 +1,1 @@
+Códigos padrões adotados pela Gem
