@@ -121,3 +121,48 @@ pagamento = BrBoleto::Remessa::Pagamento.new({
 ### Sobrescrevendo classes e validações
 
 Você pode usar as próprias classes da gem, porém, **recomendo criar uma subclasse** para os bancos que você gostaria de desenvolver. Com isso também é possível sobrescrever validações e métodos da gem. (*Isso pode ser útil caso precise tratar alguma particularidade*)
+
+##### **Exemplo:**
+
+```ruby
+class BoletoSicoob < BrBoleto::Boleto::Sicoob
+  def default_values
+    {
+      local_pagamento:   'PREFERENCIALMENTE NA EMPRESA XXXXX',
+      aceite: true
+    }
+  end
+end
+
+boleto = BoletoSicoob.new()
+boleto.aceite # true
+boleto.local_pagamento # PREFERENCIALMENTE NA EMPRESA XXXXX
+```
+
+Você pode também sobrescrever a `class` da conta, mas para isso será necessário sobrescrever um método na `class` do boleto para que funcione adequadamente:
+```ruby
+class MinhaContaSicoob < BrBoleto::Conta::Sicoob
+  # Suas regras aqui
+end
+class MeuBoletoSicoob < BrBoleto::Boleto::Sicoob
+  def conta_class
+    MinhaContaSicoob # Sem isso sua conta personalizada não vai funcioanr
+  end
+end
+
+boleto = MeuBoletoSicoob.new
+boleto.conta.class
+# => MinhaContaSicoob
+```
+
+Você pode sobrescrever os comportamentos na subclasse.
+Por exemplo, imagine que você quer sobrescrever a forma como é tratada a segunda parte do código de barras.
+**Seguindo a interface da classe BrBoleto::Boleto::Base** fica bem simples:
+
+```ruby
+class BoletoSicoob < BrBoleto::Boleto::Sicoob
+  def codigo_de_barras_do_banco
+   # Sua implementação ...
+  end
+end
+```
