@@ -69,7 +69,7 @@ boleto = BrBoleto::Boleto::Unicred.new({
   conta: {
     razao_social:   'EMPRESA EMITENTE 2',
     cpf_cnpj:       '22.222.222/2222-22',
-    carteira:       '06',
+    carteira:       '09',
     agencia:        '3040',
     codigo_cedente: '54321',
     conta_corrente: '33333',
