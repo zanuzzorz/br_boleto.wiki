@@ -11,22 +11,22 @@ Por exemplo, você gerou 2 boletos, e precisa criar um arquivo de remessa para o
 boleto = BrBoleto::Boleto::Unicred.new({
   conta: {
     razao_social:   'EMPRESA EMITENTE',
-    cpf_cnpj:       '33.486.451/0001-30',
+    cpf_cnpj:       '77.777.777/7777-77',
     carteira:       '09',
-    agencia:        '7502',
-    codigo_cedente: '433919',
-    conta_corrente: '1549049',
+    agencia:        '2121',
+    codigo_cedente: '123456',
+    conta_corrente: '1111111',
   },
   pagador: {
     nome:     'Benjamin Francisco Marcos Vinicius Fernandes',
-    cpf_cnpj: '787.933.211-12',
+    cpf_cnpj: '999.999.999-99',
     endereco: 'Rua Principal s/n 881',
     bairro:   'Centro',
     cep:      '79210-972',
     cidade:   'Anastácio',
     uf:       'MS',
     nome_avalista:      'Avalista',
-    documento_avalista: '840.106.990-43'
+    documento_avalista: '888.888.888-88'
   },
   numero_documento: 157804,
   valor_documento:  147.899,
@@ -46,11 +46,11 @@ lote = BrBoleto::Remessa::Lote.new(pagamentos: [pagamento])
 remessa = BrBoleto::Remessa::Cnab240::Unicred.new({
   conta: {
     razao_social:   'EMPRESA EMITENTE',
-    cpf_cnpj:       '33.486.451/0001-30',
+    cpf_cnpj:       '77.777.777/7777-77',
     carteira:       '09',
-    agencia:        '7502',
-    codigo_cedente: '433919',
-    conta_corrente: '1549049',
+    agencia:        '2121',
+    codigo_cedente: '123456',
+    conta_corrente: '1111111',
   },
   lotes: lote,
   sequencial_remessa:  1
@@ -67,23 +67,21 @@ O CNAB400 é composto por 1 ou vários pagamentos. A diferença de utilização 
 ```ruby
 boleto = BrBoleto::Boleto::Unicred.new({
   conta: {
-    razao_social:   'EMPRESA EMITENTE',
-    cpf_cnpj:       '33.486.451/0001-30',
-    carteira:       '14',
+    razao_social:   'EMPRESA EMITENTE 2',
+    cpf_cnpj:       '22.222.222/2222-22',
+    carteira:       '06',
     agencia:        '3040',
-    codigo_cedente: '82819',
-    conta_corrente: '54843',
+    codigo_cedente: '54321',
+    conta_corrente: '33333',
   },
   pagador: {
-    nome:               'Benjamin Francisco Marcos',
-    cpf_cnpj:           '787.933.211-12',
+    nome:               'Benjamin Francisco Marcos Jr',
+    cpf_cnpj:           '000.000.000-00',
     endereco:           'Rua Principal s/n 881',
     bairro:             'Centro',
     cep:                '79210-972',
     cidade:             'Anastácio',
-    uf:                 'MS',
-    nome_avalista:      'Avalista',
-    documento_avalista: '840.106.990-43'
+    uf:                 'MS'
   },
   numero_documento: 157804,
   valor_documento:  147.899,
@@ -100,15 +98,7 @@ pagamento = BrBoleto::Remessa::Pagamento.new({
 lote = BrBoleto::Remessa::Lote.new(pagamentos: [pagamento])
 
 remessa = BrBoleto::Remessa::Cnab400::Unicred.new({
-  conta: {
-    razao_social:   'EMPRESA EMITENTE',
-    cpf_cnpj:       '33.486.451/0001-30',
-    carteira:       '21',
-    agencia:        '3040',
-    codigo_cedente: '82819',
-    conta_corrente: '54843',
-    codigo_empresa: '433919',
-  },
+  conta: boleto.conta,
   pagamentos: [pagamento],
   sequencial_remessa:  1
 })
